@@ -1,16 +1,8 @@
 Experiencing issues with other added mods? Here are a few things I advise you to do before submitting an issue to the repository:
 
-## Experiencing UI issues
-
-If you are experiencing glitchy UI, try disabling ImmediatelyFast or Exordium. These mods both contain optimizations related to UI elements. For example, Exordium lowers UI framerate to prioritize the actual rendering of the game, which can help quite a lot, however this may cause issues with mods such as Xaero's Minimap.
-
 ## Experiencing low FPS
 
-If you are experiencing too low FPS while you think you should be getting more, try following [post-install](post-install) and see if any of that helps. If it doesn't, join my [Discord](https://discord.gg/36Tv44cYte) and open a thread there 
-
-## World takes too long to save
-
-This is likely because of this [C2ME issue](https://github.com/RelativityMC/C2ME-fabric/issues/187). I have not found a fix to this, and you may have to wait a while sometimes to save worlds. If this does happen, all I can really say is to disable C2ME (although that might be bad as well because C2ME offers some great improvements.)
+If you are experiencing too low FPS while you think you should be getting more, try following [post-install](post-install) and see if any of that helps. If it doesn't, join my [Discord](https://discord.gg/36Tv44cYte) and open a thread there
 
 ## Spawn chunks not always loaded
 
