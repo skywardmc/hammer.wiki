@@ -5,7 +5,7 @@ This page contains a few things you can do after installing Hammer to get better
 I recommend adding a few mods for extra features, but this part is optional as some people may just want to have plain vanilla w/ optimization.
 Here are a few ones I usually add:
 - [Rubidium Extra](https://modrinth.com/mod/rubidium-extra) for an FPS counter, greater particle control and other features
-- [TexTrue’s Sodium Options](https://modrinth.com/mod/textrues-rubidium-options) or [Xander’s Sodium Options](https://modrinth.com/mod/xanders-sodium-options) for an improved Sodium menu
+- [TexTrue’s Sodium Options](https://modrinth.com/mod/textrues-rubidium-options) for an improved Sodium menu
 - [Oculus](https://modrinth.com/mod/oculus) for OptiFine shader support
 
 ## Change your Minecraft settings
