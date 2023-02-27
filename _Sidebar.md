@@ -25,4 +25,4 @@
 
 ## External Links
 - [Discord Community](https://discord.gg/36Tv44cYte)
-- [Modrinth Project](https://modrinth.com/project/Adrenaline/)
+- [Modrinth Project](https://modrinth.com/project/Hammer/)
