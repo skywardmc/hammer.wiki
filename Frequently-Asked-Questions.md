@@ -1,5 +1,5 @@
 ## Can this cause data corruption?
-It's very unlikely.
+It's very unlikely, but you should always keep backups of worlds when playing anything modded.
 
 ## How can I provide feedback?
 If you want to talk about the pack or have any questions, please use the [Discord server](https://discord.gg/36Tv44cYte)! However, if you are asking for a feature to be added or giving a bug report, use the [issue tracker](https://github.com/intergrav/Hammer/issues) instead. Thanks!
