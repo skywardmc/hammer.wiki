@@ -19,7 +19,7 @@ Simply click "Add instance" and then click the Modrinth tab. Search Hammer and c
 
 ![image](https://user-images.githubusercontent.com/42325132/215309524-3e8a9f33-2f61-41a7-b70d-7dc0e773d7fa.png)
 
-After, click "OK" and you will have a fresh instance of Hammer. After that, I recommend adding mods like Reese’s Sodium Options and Mod Menu. Then, follow [post install](post-install).
+After, click "OK" and you will have a fresh instance of Hammer. After that, I recommend adding mods like TexTrue's Embeddium Options and Mod Menu. Then, follow [post install](post-install).
 
 ### Auto-Updating
 
