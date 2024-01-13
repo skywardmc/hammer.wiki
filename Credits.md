@@ -11,8 +11,8 @@
 ## Mod creators
 
 You can see the mod list of a version by clicking on it's page on Modrinth, and looking at the dependencies. Here are a few honorable mentions as this pack probably wouldn't have been made without them:
-- [Asek3](https://modrinth.com/user/Asek3) for their work on porting [Sodium](https://github.com/CaffeineMC/sodium-fabric) to Forge through [Rubidium](https://modrinth.com/mod/rubidium). This offers the main FPS improvement in the pack.
-- [AbdElAziz](https://modrinth.com/user/AbdElAziz) for their work on porting [Lithium](https://github.com/jellysquid3/lithium-fabric) to Forge through [Canary](https://modrinth.com/mod/canary).
-- [spottedleaf](https://github.com/Spottedleaf) for working on [Starlight](https://github.com/PaperMC/Starlight), which rewrites the lighting engine, fixing lighting performance and errors.
+- [embeddedt](https://modrinth.com/user/embeddedt) for their work on porting [Sodium](https://modrinth.com/mod/sodium) to Forge through [Embeddium](https://modrinth.com/mod/embeddium) and [Asek3](https://modrinth.com/user/Asek3) for initial port ([Rubidium](https://modrinth.com/mod/rubidium)). This offers the main FPS improvement in the pack.
+- [AbdElAziz](https://modrinth.com/user/AbdElAziz) for their work on porting [Lithium](https://modrinth.com/mod/lithium), [Smooth Boot](https://modrinth.com/mod/smoothboot-fabric) and [Krypton](https://modrinth.com/mod/krypton) to Forge through [Canary](https://modrinth.com/mod/canary), [Smooth Boot (Reloaded)](https://modrinth.com/mod/smooth-boot-reloaded) and [Pluto](https://modrinth.com/mod/pluto).
+- [spottedleaf](https://modrinth.com/user/spottedleaf) for working on [Starlight](https://modrinth.com/mod/starlight-forge), which rewrites the lighting engine, fixing lighting performance and errors.
 
 Once again, all mods can be found in any version page.
