@@ -4,8 +4,8 @@ This page contains a few things you can do after installing Hammer to get better
 
 I recommend adding a few mods for extra features, but this part is optional as some people may just want to have plain vanilla w/ optimization.
 Here are a few ones I usually add:
-- [Rubidium Extra](https://modrinth.com/mod/rubidium-extra) for an FPS counter, greater particle control and other features
-- [TexTrue’s Rubidium Options](https://modrinth.com/mod/textrues-rubidium-options) for an improved Rubidium menu
+- [Embeddium (Rubidium) Extra](https://modrinth.com/mod/rubidium-extra) for an FPS counter, greater particle control and other features
+- [TexTrue's Embeddium Options](https://modrinth.com/mod/textrues-embeddium-options) for an improved Rubidium menu
 - [Oculus](https://modrinth.com/mod/oculus) for OptiFine shader support
 
 ## Change your Minecraft settings
@@ -16,7 +16,7 @@ Start by changing your render distance. The higher this number, the further you 
 
 After this, you can change your simulation distance. This is the distance in chunks that entities, blocks, fluids, etc are ticked, meaning that things like farms outside of this distance may not work properly. Unless you have areas with big farms and such, the default 5 should work well. If not, use 8-12. *This only really affects singleplayer - you won't notice anything while playing on servers.*
 
-I recommend keeping V-Sync turned off unless you notice bad screen tearing, which in that case, turn it on or use Adaptive V-Sync. To use Adaptive V-Sync, you will need to install the [Rubidium Extra](https://modrinth.com/project/rubidium-extra) mod.
+I recommend keeping V-Sync turned off unless you notice bad screen tearing, which in that case, turn it on or use Adaptive V-Sync. To use Adaptive V-Sync, you will need to install the [Embeddium (Rubidium) Extra](https://modrinth.com/project/rubidium-extra) mod.
 
 In the quality section, set graphics quality to "fast" on low-end systems and "fancy" on mid-range to high-end systems. This will affect if leaves are transparent or not, weather particles, and other things.
 
